@@ -1,12 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Prediction Result</title>
+    <title>Rain Prediction</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("{{ url_for('static', filename='rain.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+        }
+
+        .message {
+            position: absolute;
+            top: 10%;
+            width: 100%;
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 2px 2px 8px black;
+        }
+    </style>
 </head>
 <body>
 
-    <h1>🌧 It Will Rain Tomorrow</h1>
-    <a href="/">Go Back</a>
+<div class="message">
+    🌧 Today rainfall is expected!
+</div>
 
 </body>
 </html>

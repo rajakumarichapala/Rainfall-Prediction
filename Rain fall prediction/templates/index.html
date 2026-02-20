@@ -2,22 +2,80 @@
 <html>
 <head>
     <title>Rainfall Prediction System</title>
+
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='bg.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            width: 400px;
+            margin: 80px auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #2c7be5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1a5edb;
+        }
+    </style>
+
 </head>
 <body>
 
-    <h1>Rainfall Prediction System</h1>
+    <div class="container">
+        <h1>Rainfall Prediction System</h1>
 
-    <form action="/predict" method="POST">
+        <form action="/predict" method="POST">
 
-        Temperature Avg: <input type="text" name="temp"><br><br>
-        Humidity (%): <input type="text" name="humidity"><br><br>
-        Wind Speed (km/h): <input type="text" name="wind"><br><br>
-        Pressure (hPa): <input type="text" name="pressure"><br><br>
-        Cloud Cover (%): <input type="text" name="cloud"><br><br>
+            Temperature Avg:
+            <input type="text" name="temp">
 
-        <button type="submit">Predict</button>
+            Humidity (%):
+            <input type="text" name="humidity">
 
-    </form>
+            Wind Speed (km/h):
+            <input type="text" name="wind">
+
+            Pressure (hPa):
+            <input type="text" name="pressure">
+
+            Cloud Cover (%):
+            <input type="text" name="cloud">
+
+            <br><br>
+            <button type="submit">Predict</button>
+
+        </form>
+    </div>
 
 </body>
 </html>

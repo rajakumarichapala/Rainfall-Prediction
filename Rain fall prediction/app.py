@@ -15,6 +15,7 @@ def home():
 
 @app.route('/predict', methods=['POST'])
 def predict():
+    print(request.form)
     features = [
         float(request.form['temp']),
         float(request.form['humidity']),
@@ -37,3 +38,4 @@ def predict():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
